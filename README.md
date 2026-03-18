@@ -50,7 +50,7 @@ This repository is the most comprehensive open-source AI documentation system on
 </table>
 </div>
 
-> **New here?** Start with the [Master Navigation Index](NAVIGATION_INDEX.md) for a guided overview, or pick a [Learning Path](#-learning-paths) that matches your experience level.
+> **New here?** Start with the [Master Navigation Index](navigation-index.md) for a guided overview, or pick a [Learning Path](#-learning-paths) that matches your experience level.
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -65,10 +65,10 @@ All content is organized into 25 chapters grouped by theme. Click any Part to ex
 
 | Chapter | Title | What You Will Learn |
 |:-------:|-------|---------------------|
-| 1 | [Foundational Machine Learning](01_Foundational_Machine_Learning/) | Linear algebra, calculus, probability, core ML algorithms, statistical learning theory |
-| 2 | [Advanced Deep Learning](02_Advanced_Deep_Learning/) | Neural architectures (CNNs, RNNs, Transformers, GNNs), optimization, emerging models like Mamba and SSMs |
-| 3 | [Natural Language Processing](03_Natural_Language_Processing/) | Linguistic foundations, Transformers, large language models, text processing, sentiment analysis |
-| 4 | [Computer Vision](04_Computer_Vision/) | Image processing, object detection, segmentation, 3D vision, NeRF, Gaussian Splatting |
+| 1 | [Foundational Machine Learning](chapters/01-foundational-machine-learning/) | Linear algebra, calculus, probability, core ML algorithms, statistical learning theory |
+| 2 | [Advanced Deep Learning](chapters/02-advanced-deep-learning/) | Neural architectures (CNNs, RNNs, Transformers, GNNs), optimization, emerging models like Mamba and SSMs |
+| 3 | [Natural Language Processing](chapters/03-natural-language-processing/) | Linguistic foundations, Transformers, large language models, text processing, sentiment analysis |
+| 4 | [Computer Vision](chapters/04-computer-vision/) | Image processing, object detection, segmentation, 3D vision, NeRF, Gaussian Splatting |
 
 </details>
 
@@ -79,9 +79,9 @@ All content is organized into 25 chapters grouped by theme. Click any Part to ex
 
 | Chapter | Title | What You Will Learn |
 |:-------:|-------|---------------------|
-| 5 | [Generative AI](05_Generative_AI/) | Foundation models, LLMs, diffusion models, text-to-image, multimodal generation |
-| 6 | [AI Agents and Autonomous Systems](06_AI_Agents_and_Autonomous/) | Agent frameworks, reinforcement learning, multi-agent coordination, robotics |
-| 7 | [AI Ethics and Safety](07_AI_Ethics_and_Safety/) | Bias and fairness, AI alignment, governance frameworks, constitutional AI, interpretability |
+| 5 | [Generative AI](chapters/05-generative-ai/) | Foundation models, LLMs, diffusion models, text-to-image, multimodal generation |
+| 6 | [AI Agents and Autonomous Systems](chapters/06-ai-agents-and-autonomous/) | Agent frameworks, reinforcement learning, multi-agent coordination, robotics |
+| 7 | [AI Ethics and Safety](chapters/07-ai-ethics-and-safety/) | Bias and fairness, AI alignment, governance frameworks, constitutional AI, interpretability |
 
 </details>
 
@@ -92,10 +92,10 @@ All content is organized into 25 chapters grouped by theme. Click any Part to ex
 
 | Chapter | Title | What You Will Learn |
 |:-------:|-------|---------------------|
-| 8 | [AI Applications -- Industry](08_AI_Applications_Industry/) | Healthcare AI, financial modeling, business intelligence, scientific applications |
-| 9 | [Emerging Interdisciplinary AI](09_Emerging_Interdisciplinary_AI/) | AI intersecting with science, humanities, engineering, and creative domains |
-| 10 | [Technical and Methodological Foundations](10_Technical_and_Methodological_Foundations/) | MLOps, edge AI, hardware accelerators, quantum computing for AI |
-| 11 | [Future Directions and Advanced Concepts](11_Future_Directions_and_Advanced_Concepts/) | AGI research, consciousness studies, superintelligence theory |
+| 8 | [AI Applications -- Industry](chapters/08-ai-applications-industry/) | Healthcare AI, financial modeling, business intelligence, scientific applications |
+| 9 | [Emerging Interdisciplinary AI](chapters/09-emerging-interdisciplinary-ai/) | AI intersecting with science, humanities, engineering, and creative domains |
+| 10 | [Technical and Methodological Foundations](chapters/10-technical-and-methodological-foundations/) | MLOps, edge AI, hardware accelerators, quantum computing for AI |
+| 11 | [Future Directions and Advanced Concepts](chapters/11-future-directions-and-advanced-concepts/) | AGI research, consciousness studies, superintelligence theory |
 
 </details>
 
@@ -106,11 +106,11 @@ All content is organized into 25 chapters grouped by theme. Click any Part to ex
 
 | Chapter | Title | What You Will Learn |
 |:-------:|-------|---------------------|
-| 12 | [Emerging Research 2025](12_Emerging_Research_2025/) | Latest breakthroughs, climate AI, cultural AI, and cutting-edge developments |
-| 13 | [Prompt Engineering and Advanced Techniques](13_Prompt_Engineering_and_Advanced_Techniques/) | Chain-of-thought, tree-of-thought, ReAct, tool use, prompt optimization |
-| 14 | [AI Business and Enterprise](14_AI_Business_Enterprise/) | Enterprise AI architecture, governance, ROI frameworks, business strategy |
-| 15 | [Specialized Applications](15_Specialized_Applications/) | Domain-specific AI for healthcare, autonomous vehicles, creative industries |
-| 16 | [Emerging AI Paradigms](16_Emerging_AI_Paradigms/) | Edge AI, federated learning, explainable AI, AI-driven scientific discovery |
+| 12 | [Emerging Research 2025](chapters/12-emerging-research-2025/) | Latest breakthroughs, climate AI, cultural AI, and cutting-edge developments |
+| 13 | [Prompt Engineering and Advanced Techniques](chapters/13-prompt-engineering/) | Chain-of-thought, tree-of-thought, ReAct, tool use, prompt optimization |
+| 14 | [AI Business and Enterprise](chapters/14-ai-business-enterprise/) | Enterprise AI architecture, governance, ROI frameworks, MLOps, deployment strategies |
+| 15 | [Specialized Applications](chapters/15-specialized-applications/) | Domain-specific AI for healthcare, autonomous vehicles, creative industries |
+| 16 | [Emerging AI Paradigms](chapters/16-emerging-ai-paradigms/) | Edge AI, federated learning, explainable AI, AI-driven scientific discovery |
 
 </details>
 
@@ -121,10 +121,10 @@ All content is organized into 25 chapters grouped by theme. Click any Part to ex
 
 | Chapter | Title | What You Will Learn |
 |:-------:|-------|---------------------|
-| 17 | [AI for Social Good and Impact](17_AI_for_Social_Good_and_Impact/) | Education, healthcare access, environmental protection, humanitarian AI |
-| 18 | [AI Policy and Regulation](18_AI_Policy_and_Regulation/) | Global governance, AI legislation, compliance frameworks, ethical standards |
-| 19 | [Human-AI Collaboration and Augmentation](19_Human_AI_Collaboration_and_Augmentation/) | Workforce augmentation, cognitive enhancement, brain-computer interfaces |
-| 20 | [AI in Entertainment and Media](20_AI_Entertainment_Media/) | AI-generated entertainment, gaming, film production, music composition |
+| 17 | [AI for Social Good and Impact](chapters/17-ai-for-social-good/) | Education, healthcare access, environmental protection, humanitarian AI |
+| 18 | [AI Policy and Regulation](chapters/18-ai-policy-and-regulation/) | Global governance, AI legislation, compliance frameworks, ethical standards |
+| 19 | [Human-AI Collaboration and Augmentation](chapters/19-human-ai-collaboration/) | Workforce augmentation, cognitive enhancement, brain-computer interfaces |
+| 20 | [AI in Entertainment and Media](chapters/20-ai-entertainment-media/) | AI-generated entertainment, gaming, film production, music composition |
 
 </details>
 
@@ -135,11 +135,11 @@ All content is organized into 25 chapters grouped by theme. Click any Part to ex
 
 | Chapter | Title | What You Will Learn |
 |:-------:|-------|---------------------|
-| 21 | [AI in Agriculture and Food Systems](21_AI_in_Agriculture_and_Food_Systems/) | Precision farming, crop monitoring, food safety, supply chain optimization |
-| 22 | [AI for Smart Cities and Infrastructure](22_AI_for_Smart_Cities_and_Infrastructure/) | Urban planning, transportation systems, energy management, waste optimization |
-| 23 | [AI in Aerospace and Defense](23_AI_in_Aerospace_and_Defense/) | Autonomous flight, space exploration, satellite imaging, defense systems |
-| 24 | [AI in Energy and Climate](24_AI_in_Energy_and_Climate/) | Smart grids, renewable energy optimization, climate modeling, carbon tracking |
-| 25 | [Future of AI and Emerging Trends](25_Future_of_AI_and_Emerging_Trends/) | Quantum AI, neuromorphic computing, human augmentation, next-generation architectures |
+| 21 | [AI in Agriculture and Food Systems](chapters/21-ai-agriculture-and-food/) | Precision farming, crop monitoring, food safety, supply chain optimization |
+| 22 | [AI for Smart Cities and Infrastructure](chapters/22-ai-smart-cities/) | Urban planning, transportation systems, energy management, waste optimization |
+| 23 | [AI in Aerospace and Defense](chapters/23-ai-aerospace-and-defense/) | Autonomous flight, space exploration, satellite imaging, defense systems |
+| 24 | [AI in Energy and Climate](chapters/24-ai-energy-and-climate/) | Smart grids, renewable energy optimization, climate modeling, carbon tracking |
+| 25 | [Future of AI and Emerging Trends](chapters/25-future-of-ai/) | Quantum AI, neuromorphic computing, human augmentation, next-generation architectures |
 
 </details>
 
@@ -160,7 +160,7 @@ Start from zero and build a solid foundation.
 
 Ch.1 Foundational ML &#8594; Ch.2 Deep Learning &#8594; Ch.3 NLP &#8594; Ch.4 Computer Vision
 
-[Start with Chapter 1](01_Foundational_Machine_Learning/)
+[Start with Chapter 1](chapters/01-foundational-machine-learning/)
 
 </td>
 <td width="50%" valign="top">
@@ -171,7 +171,7 @@ Expand into generative AI, agents, and production systems.
 
 Ch.5 Generative AI &#8594; Ch.6 Agents &#8594; Ch.13 Prompt Engineering &#8594; Ch.10 MLOps
 
-[Start with Chapter 5](05_Generative_AI/)
+[Start with Chapter 5](chapters/05-generative-ai/)
 
 </td>
 </tr>
@@ -184,7 +184,7 @@ Dive into cutting-edge research and interdisciplinary AI.
 
 Ch.9 Interdisciplinary &#8594; Ch.11 Future Directions &#8594; Ch.12 Emerging Research &#8594; Ch.16 New Paradigms
 
-[Start with Chapter 9](09_Emerging_Interdisciplinary_AI/)
+[Start with Chapter 9](chapters/09-emerging-interdisciplinary-ai/)
 
 </td>
 <td width="50%" valign="top">
@@ -195,7 +195,7 @@ Apply AI to your domain with ethics and governance in mind.
 
 Choose domain (Ch.15-25) &#8594; Ch.7 Ethics &#8594; Ch.18 Policy &#8594; Ch.14 Enterprise AI
 
-[Start with Chapter 8](08_AI_Applications_Industry/)
+[Start with Chapter 8](chapters/08-ai-applications-industry/)
 
 </td>
 </tr>
@@ -261,13 +261,14 @@ Go deeper with these specialized resources:
 
 | Resource | Description |
 |----------|-------------|
-| [Master Navigation Index](NAVIGATION_INDEX.md) | Complete topic index with quick-start guides and learning paths |
-| [Full Structure Guide](00_STRUCTURE_GUIDE.md) | Documentation architecture and performance optimization details |
-| [Knowledge System](KNOWLEDGE_SYSTEM_README.md) | Intelligent cross-referencing and knowledge graph system |
-| [Cross-Reference System](CROSS_REFERENCE_README.md) | Semantic linking between 250+ concepts with 1200+ relationships |
-| [Example Projects](EXAMPLE_PROJECTS_MASTER.md) | 12 categories of production-ready project implementations |
-| [Collaboration System](COLLABORATION_SYSTEM_README.md) | Real-time multi-user editing, comments, and Q&A platform |
-| [Complete Topic Overview](00_Overview.md) | Master index of all 1500+ AI topics covered |
+| [Master Navigation Index](navigation-index.md) | Complete topic index with quick-start guides and learning paths |
+| [Full Structure Guide](structure-guide.md) | Documentation architecture and performance optimization details |
+| [Knowledge System](knowledge-system-readme.md) | Intelligent cross-referencing and knowledge graph system |
+| [Cross-Reference System](cross-reference-readme.md) | Semantic linking between 250+ concepts with 1200+ relationships |
+| [Example Projects](example-projects-master.md) | 12 categories of production-ready project implementations |
+| [Collaboration System](collaboration-system-readme.md) | Real-time multi-user editing, comments, and Q&A platform |
+| [Complete Topic Overview](overview.md) | Master index of all 1500+ AI topics covered |
+| [Reference Materials](references/) | Guides, industry examples, terminology, research reports |
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -276,7 +277,7 @@ Go deeper with these specialized resources:
 This is a community-driven project and contributions are welcome. Please read the guidelines before getting started.
 
 - [Contributing Guidelines](CONTRIBUTING.md)
-- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Code of Conduct](code-of-conduct.md)
 - [Open Issues](https://github.com/UmutKorkmaz/ai-docs/issues)
 
 ## License
