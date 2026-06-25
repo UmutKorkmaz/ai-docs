@@ -37,7 +37,7 @@ function MarkdownViewer({ filePath }) {
                 cleanPath = `${cleanPath}/00_Overview.md`;
               }
             }
-          } catch (e) {
+          } catch {
             // Continue with original path
           }
         }

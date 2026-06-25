@@ -8,15 +8,6 @@ const __dirname = dirname(__filename);
 const sourceDir = join(__dirname, '..');
 const targetDir = join(__dirname, 'public');
 
-// Patterns to copy
-const patterns = [
-  '**/*.md',
-  'assets/**/*',
-  'visuals/**/*',
-  'interactive/**/*.ipynb',
-  'code_examples/**/*.py',
-];
-
 // Directories and files to skip
 const skipDirs = new Set([
   'node_modules',

@@ -16,7 +16,7 @@ function extractTitle(filePath) {
     }
     // Fallback to filename
     return path.basename(filePath, '.md').replace(/_/g, ' ');
-  } catch (error) {
+  } catch {
     return path.basename(filePath, '.md').replace(/_/g, ' ');
   }
 }
@@ -163,7 +163,6 @@ function generateDocsConfig() {
   });
 
   const additionalDocs = docsTree.filter(item => {
-    const name = item.title.toLowerCase();
     return !mainSections.includes(item) && !item.isDirectory;
   });
 
