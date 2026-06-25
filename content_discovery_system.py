@@ -1209,7 +1209,6 @@ class ContentDiscoverySystem:
     def detect_trending_topics(self) -> Dict[str, float]:
         """Detect trending topics based on content updates and references"""
         logger.info("Detecting trending topics...")
-")
 
         trending = {}
 
